@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "TechNova", "location": "New York", "industry": "Technology" },
+  { "id": 2, "name": "HealthPlus", "location": "London", "industry": "Healthcare" },
+  { "id": 3, "name": "EcoBuild", "location": "Berlin", "industry": "Construction" },
+  { "id": 4, "name": "Foodies", "location": "Paris", "industry": "Food" },
+  { "id": 5, "name": "FinSmart", "location": "Mumbai", "industry": "Finance" }
+]
